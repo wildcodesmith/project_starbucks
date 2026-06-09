@@ -3,7 +3,7 @@
     padding: 0;
 }
 a{
-    color:inherit;
+    color:black;
     text-decoration: none;
 }
 a:hover{
@@ -50,7 +50,14 @@ nav .left-bar {
 
 
 }
+nav .left-bar div a{
+        color:black;
+    text-decoration: none;
+}
+nav .left-bar div a:hover{
+    color: var(--common-color);
 
+}
 nav .left-bar>* {
 
 
