@@ -2,6 +2,13 @@
     margin: 0;
     padding: 0;
 }
+a{
+    color:inherit;
+    text-decoration: none;
+}
+a:hover{
+    color: var(--common-color);
+}
 
 body {
     font-family: var(--roboto);
