@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--roboto);
+}
+
+:root {
+    --roboto: "Roboto", sans-serif;
+    --common-color: rgb(0, 98, 66)
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    /* padding: 20px 60px; */
+    padding: 0 60px;
+
+    height: 100px;
+
+
+
+}
+
+nav .left-bar {
+
+    display: flex;
+
+    justify-content: space-evenly;
+
+    align-items: center;
+    gap: 25px;
+    font-family: var(--roboto);
+    font-size: 0.94rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    /* background-color: aquamarine; */
+
+
+
+
+}
+
+nav .left-bar>* {
+
+
+    height: 100%;
+    align-content: center;
+}
+
+nav .left-bar .rewards {
+    border-bottom: 7px var(--common-color) solid;
+    border-top: 7px solid transparent;
+
+
+}
+
+nav .left-bar figure img {
+    max-width: 50px;
+}
+
+nav .left-bar div:nth-child(2) {
+    margin-left: 25px;
+}
+
+nav .right-bar {
+    display: flex;
+
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 15px;
+    font-family: var(--roboto);
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    font-size: 0.95rem;
+
+
+
+
+}
+
+
+nav .right-bar a:nth-child(1) {
+    margin-right: 50px;
+    display: flex;
+    gap: 10px;
+    font-size: 0.91rem;
+    font-weight: 450;
+    flex-direction: row;
+    letter-spacing: 0.8px;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+
+
+
+}
+
+nav .right-bar a:hover {
+    color: var(--common-color);
+
+    img {
+        color: var(--common-color)
+    }
+}
+
+nav .right-bar button.first {
+    padding: 6px 17px;
+    border-radius: 15px;
+    font-weight: 500;
+    border: 1px solid black;
+    letter-spacing: 1.1px;
+    box-sizing: border-box;
+
+
+
+}
+
+nav .right-bar button.second {
+    padding: 7px 17px;
+    border-radius: 15px;
+    letter-spacing: 1.1px;
+    font-weight: 500;
+
+    border: none;
+    background-color: black;
+    color: white;
+
+
+}
+
+.page-header {
+    background-color: var(--common-color);
+
+    min-height: 100px;
+    align-content: center;
+    margin-top: 7px;
+    color: rgb(243, 233, 217);
+    width: 100vw;
+
+}
+
+.page-header h2 {
+
+
+    text-align: center;
+    font-family: var(--roboto);
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.page-header h4 {
+    text-align: center;
+    font-family: var(--roboto);
+    font-weight: 400;
+
+
+}
+
+.main-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    padding: 50px;
+    gap: 150px;
+
+    background-color: rgb(243, 233, 217);
+
+
+}
+
+.main-section .left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+    align-items: center;
+
+
+}
+
+.main-section .left-content .heading {
+    font-size: 1.5rem;
+    color: rgb(122, 82, 48);
+    font-weight: 600;
+
+}
+
+.main-section .left-content h1 {
+    color: rgb(44, 61, 40);
+    font-weight: 800;
+    font-size: 3rem;
+    letter-spacing: 2px;
+
+
+    text-align: center;
+}
+
+.main-section .left-content .des {
+    color: rgb(44, 61, 40);
+    font-weight: 450;
+    letter-spacing: 1.4px;
+    text-align: center;
+    line-height: 1.8rem;
+}
+
+.main-section .left-content div button {
+    background-color: var(--common-color);
+    color: rgb(243, 233, 217);
+    font-size: 1.15rem;
+    padding: 6px 14px;
+    border-radius: 15px;
+    border: none;
+}
+
+
+
+.main-section .right-content {
+    max-width: 400px;
+}
+
+.main-section .right-content img {
+    max-width: 100%;
+}
+
+article.working-process {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 70px;
+    box-sizing: border-box;
+}
+
+article.working-process h3 {
+    color: rgb(44, 61, 40);
+    font-weight: 800;
+    font-size: 1.8rem;
+    padding-bottom: 23px;
+}
+
+article.working-process .heading-des,
+article.working-process .block .text_mssg {
+    color: rgb(71 69 66 / 90%);
+    font-weight: 420;
+    font-size: 1rem;
+    padding-bottom: 50px;
+    letter-spacing: 0.7px;
+
+}
+
+article.working-process .block-container {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+article.working-process .block {
+    max-width: 350px;
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+article.working-process .block h4 {
+    color: rgb(44, 61, 40);
+    font-weight: 650;
+    font-size: 1.4rem;
+
+
+}
