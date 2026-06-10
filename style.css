@@ -2,11 +2,13 @@
     margin: 0;
     padding: 0;
 }
-a{
-    color:black;
+
+a {
+    color: black;
     text-decoration: none;
 }
-a:hover{
+
+a:hover {
     color: var(--common-color);
 }
 
@@ -50,14 +52,17 @@ nav .left-bar {
 
 
 }
-nav .left-bar div a{
-        color:black;
+
+nav .left-bar div a {
+    color: black;
     text-decoration: none;
 }
-nav .left-bar div a:hover{
+
+nav .left-bar div a:hover {
     color: var(--common-color);
 
 }
+
 nav .left-bar>* {
 
 
@@ -251,10 +256,12 @@ article.working-process {
     align-items: center;
 
     padding: 70px;
+    padding-bottom: 100px;
     box-sizing: border-box;
 }
 
-article.working-process h3 {
+article.working-process h3,
+article.benefits-container h2 {
     color: rgb(44, 61, 40);
     font-weight: 800;
     font-size: 1.8rem;
@@ -262,13 +269,22 @@ article.working-process h3 {
 }
 
 article.working-process .heading-des,
-article.working-process .block .text_mssg {
+article.benefits-container .heading-des {
     color: rgb(71 69 66 / 90%);
     font-weight: 420;
     font-size: 1rem;
     padding-bottom: 50px;
     letter-spacing: 0.7px;
 
+}
+
+article.working-process .block .text_mssg {
+    color: rgb(71 69 66 / 90%);
+    font-weight: 420;
+    font-size: 1rem;
+    padding-bottom: 50px;
+    letter-spacing: 0.7px;
+    text-align: center;
 }
 
 article.working-process .block-container {
@@ -280,12 +296,11 @@ article.working-process .block-container {
 
 article.working-process .block {
     max-width: 350px;
-
-
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
+
 }
 
 article.working-process .block h4 {
@@ -294,4 +309,91 @@ article.working-process .block h4 {
     font-size: 1.4rem;
 
 
+}
+
+article.benefits-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+article.benefits-container .blog-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+article.benefits-container .blog-container .c-blog {
+    border: 2px solid red;
+    max-width: 360px;
+    border-radius: 34px;
+    padding: 40px 0px 92px 20px;
+    border: none;
+
+}
+
+article.benefits-container .blog-container .blog-one {
+    color: rgb(247, 240, 228);
+
+    background-image: url(images/green-bg.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-size: contain;
+    background-color: rgb(0, 98, 66);
+}
+
+article.benefits-container .blog-container .blog-two {
+    color: rgb(44, 61, 40);
+    background-color: rgb(202, 162, 88);
+    background-image: url(images/gold-bg.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-size: contain;
+}
+
+article.benefits-container .blog-container .blog-three {
+    color: rgb(247, 240, 228);
+    background-color: rgb(23, 23, 23);
+    background-image: url(images/reserve-bg.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-size: contain;
+}
+
+
+
+article.benefits-container .blog-container .c-blog h3 {
+
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    padding-bottom: 8px;
+}
+
+article.benefits-container .blog-container .c-blog h4 {
+    text-align: center;
+    padding-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+article.benefits-container .blog-container .c-blog p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding-top: 15px;
+}
+
+article.benefits-container .blog-container .blog-one p {
+    color: rgb(247 240 228 / 92%);
+}
+
+article.benefits-container .blog-container .blog-two p {
+    color: rgb(44 61 40 / 92%);
+}
+
+article.benefits-container .blog-container .blog-three p {
+    color: rgb(247 240 228 / 78%);
 }
