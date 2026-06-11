@@ -6,6 +6,7 @@
 a {
     color: black;
     text-decoration: none;
+    cursor: pointer;
 }
 
 a:hover {
@@ -261,7 +262,8 @@ article.working-process {
 }
 
 article.working-process h3,
-article.benefits-container h2 {
+article.benefits-container h2,
+section.get-your-favourites .top-content h3 {
     color: rgb(44, 61, 40);
     font-weight: 800;
     font-size: 1.8rem;
@@ -269,7 +271,8 @@ article.benefits-container h2 {
 }
 
 article.working-process .heading-des,
-article.benefits-container .heading-des {
+article.benefits-container .heading-des,
+section.get-your-favourites .favourite-items .description {
     color: rgb(71 69 66 / 90%);
     font-weight: 420;
     font-size: 1rem;
@@ -396,4 +399,80 @@ article.benefits-container .blog-container .blog-two p {
 
 article.benefits-container .blog-container .blog-three p {
     color: rgb(247 240 228 / 78%);
+}
+
+section.get-your-favourites {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 0 auto;
+    max-width: 1150px;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 30px;
+    margin-bottom: 70px;
+}
+
+section.get-your-favourites .top-content {
+    background-color: rgb(243, 233, 217);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2;
+
+
+}
+
+section.get-your-favourites .top-content h3 {
+    padding-top: 50px;
+}
+
+section.get-your-favourites .top-content .star-ratting {
+    font-size: 1.2rem;
+    color: rgb(44, 61, 40);
+    font-weight: 700;
+
+    /* display: flex;
+        flex-direction: row;
+        gap:30px; */
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+
+
+}
+
+section.get-your-favourites .top-content .star-ratting>* {
+    box-sizing: border-box;
+    padding: 17px;
+}
+
+section.get-your-favourites .top-content .star-ratting p:nth-child(1) {
+    border-bottom: 4px solid var(--common-color);
+
+}
+
+section.get-your-favourites .favourite-items {
+    background-color: rgb(241, 236, 228);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    box-shadow: inset rgb(200 193 181) 0px 1px 20px 0px;
+    padding: 40px 0;
+
+
+}
+
+section.get-your-favourites .favourite-items .description {
+
+
+    line-height: 30px;
+    text-align: center;
 }
